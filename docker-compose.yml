@@ -1,0 +1,9 @@
+services:
+  grist-extra-tnas:
+    image: gristlabs/grist:1.7.23
+    restart: unless-stopped
+    user: "1000:1000"
+    ports:
+      - "35560:8484"
+    volumes:
+      - ./persist:/persist
